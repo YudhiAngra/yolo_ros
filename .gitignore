@@ -1,0 +1,91 @@
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Cache
+.cache/
+.cache-loader/
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ROS 2 Build Artifacts
+install/
+log/
+build/
+.colcon/
+*.bag
+*.db3
+
+# Generated Doxygen Documentation
+docs/*
+!docs/media/
+!docs/*.md
+
+# ONNX Runtime Custom Build Directories
+ort-*
+
+# Docker
+.docker/
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Testing and Coverage
+coverage/
+.coverage.*
+nosetests.xml
+junit.xml
+
+# Local Configuration
+*.local
